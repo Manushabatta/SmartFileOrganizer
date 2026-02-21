@@ -52,7 +52,7 @@ Documents/resume.pdf
 ![alt text](image.png)
 
 ### After organizing
-![After](after.png)
+![alt text](image-1.png)
 
 ## Author
 
